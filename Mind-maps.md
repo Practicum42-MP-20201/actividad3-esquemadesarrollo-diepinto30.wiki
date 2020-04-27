@@ -1,1 +1,1 @@
-ss
+![](https://github.com/Practicum42-MP-20201/actividad3-esquemadesarrollo-diepinto30/blob/master/mindMaps/mapSolution.png?raw=true)
