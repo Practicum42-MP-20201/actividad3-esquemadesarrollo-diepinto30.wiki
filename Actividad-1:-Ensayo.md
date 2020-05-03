@@ -1,0 +1,12 @@
+## Universidad Técnica Particular de Loja
+# Proyecto de fin de carrera GP 4.2
+Diego Fernando Pinto Orellana
+17 de abril del 2020
+______________________________________
+Si partimos desde el concepto sobre una pandemia el cual nos dice que la palabra “pandemia” viene del griego “pandemos”, que significa todos. Por lo tanto, “pandemos” es un concepto en el que existe la creencia de que la población del mundo entero probablemente estará expuesta a esta infección y potencialmente una proporción de ellos se enfermaría o fallecieran. Con lo que esta pasado ahora el todo el mundo ha visto que todos somos capaces de ayudar que de tal manera sirvan para todos esos héroes que están expuesto a este virus, como ayudar a imprimir en 3D de algunos implementos que sean necesarios como mascarillas o algunos adaptaros para los respirados que hoy en día son la parte fundamental entre vivir o morir. 
+
+Uno de los problemas que se pude ver en la película y de lo que esta pasando en la vida real, es que las autoridades no son capaces de como afrontar estos problemas desde el punto de vista económico y de salud, de los cuales han sido los mas afectados debido que en la parte económica no existe solvencia y de esta manera se ha visto afecta todos; por otra parte el área de salud es el mas golpeado porque las autoridades de salud nunca vieron algún problema de este tamaño en sus países y de esta manera no hubo un plan de contingencia y así este se menos afectado. 
+
+Ahora si lo miramos desde el punto de vista de mi trabajo de titulación, creo que podría ser de mucha ayuda debido a con los datos (datos abiertos estructuras) que se tiene en la web se puede hacer aproximaciones de como este afectaría en la economía y como se podría ayudar. También ayudar a los médicos y personas a determinar cuales son sus síntomas y dar una primera aproximación de que enfermedad pueda que tenga o solo sea una afición gripal y así descartar que tenga una posibilidad de estar enfermo con el virus que este afectado en ese momento. Otra manera seria apoyando a los gobiernos a mejor sus datos debido que estos están entregando en infografías y estos no son fáciles de accede para crear aplicaciones que den información en tiempo real y de esta manera llevar una mejor toda la información del país.
+
+Finalmente puedo concluir que todos estamos en la capacidad a ayudar desde todos los ámbitos que sean posibles y así buscar soluciones que nos ayuden a todos y poder superar este problema, porque de esta salimos, pero salimos juntos.
